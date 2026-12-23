@@ -1,8 +1,9 @@
 # 포켓몬 카드 GB2 한글 패치
 
 <p align="center">
-  <img src="images/title-screen.png" alt="한글 타이틀 로고 화면" width="30%">
-  <img src="images/battle-screen.png" alt="한글 대전 화면" width="30%">
+  <img src="images/title-screen.jpg" alt="한글 타이틀 로고 화면" width="30%">
+  <img src="images/dialogue-screen.jpg" alt="한글 대사 화면" width="30%">
+  <img src="images/battle-screen.jpg" alt="한글 대전 화면" width="30%">
 </p>
 
 게임보이 컬러 게임 **포켓몬 카드 GB2 - GR단 등장!**의 한국어 팬 번역 패치입니다.
