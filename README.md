@@ -10,15 +10,14 @@
 
 ## 주요 특징
 
-- 게임 내 텍스트 전체 한글화 (대화·메뉴·카드·도감 설명)
+- 게임 내 텍스트 한글화 (대화·메뉴·카드·도감 설명)
 - 한글 두벌식 키보드 구현
 - 조사 자동 선택 (이름·카드명·숫자 뒤 은/는, 이/가 등을 받침에 맞게 자동 표기)
 - 타이틀 로고, 부스터팩, 배너 한글 레터링
 
 ## 다운로드
-
-- [gb2_korean.bps](../../releases/download/v3.11/gb2_korean.bps) (권장)
-- [gb2_korean.ips](../../releases/download/v3.11/gb2_korean.ips)
+- [gb2_korean.bps](../../releases/download/1.0.0/gb2_korean.bps) (권장)
+- [gb2_korean.ips](../../releases/download/1.0.0/gb2_korean.ips)
 
 ## 패치 방법
 
